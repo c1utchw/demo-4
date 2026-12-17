@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1" /><title>Запись</title
+    ><link rel="icon" href="../assets/images/moon.svg" /><link
+      rel="stylesheet"
+      href="../assets/css/style.css" /><script
+      defer
+      src="../assets/js/site.js"
+    ></script
+    ><script defer src="../config/contacts.js"></script
+    ><script defer src="../assets/js/booking.js"></script></head
+  ><body class="booking"
+    ><header
+      ><a class="brand" href="../index.html"
+        ><img src="../assets/images/moon.svg" alt="" /><span>Луна</span></a
+      ><button
+        class="menu"
+        aria-expanded="false"
+        aria-controls="navigation"
+        aria-label="Открыть меню"
+        >☰</button
+      ><nav id="navigation" aria-label="Меню" hidden
+        ><a href="../index.html#services">Услуги</a
+        ><a href="../index.html#about">Обо мне</a
+        ><a href="../index.html#faq">Частые вопросы</a
+        ><a href="booking.html">Запись</a></nav
+      ></header
+    ><main
+      ><section class="service"
+        ><p class="label">Личная встреча</p
+        ><div class="orb"><img src="../assets/images/moon.svg" alt="" /></div
+        ><h1>Запись<br />на консультацию</h1
+        ><p>Выберите направление и оставьте контакт для ответа.</p></section
+      ><section class="form"
+        ><form id="request"
+          ><label
+            >Как к вам обращаться?<input
+              required
+              name="person"
+              maxlength="80"
+              autocomplete="given-name"
+              placeholder="Ваше имя" /></label
+          ><label
+            >Формат<select name="format"
+              ><option value="tarot">Таро и расклады</option
+              ><option value="astro">Астрология</option
+              ><option value="magic">Магия</option
+              ><option value="ritual">Обряды</option></select
+            ></label
+          ><label
+            >Контакт для ответа<input
+              required
+              name="contact"
+              maxlength="100"
+              placeholder="Телефон или @username" /></label
+          ><label
+            >Ваш вопрос<textarea
+              name="question"
+              maxlength="1200"
+              placeholder="По желанию"
+            ></textarea></label
+          ><button class="glow" type="submit" disabled
+            >Написать в WhatsApp ✧</button
+          ><noscript
+            >Для подготовки сообщения включите JavaScript.</noscript
+          ></form
+        ><dialog id="review" aria-labelledby="review-title"
+          ><h2 id="review-title">Ваше сообщение</h2><p id="draft"></p
+          ><p id="delivery"></p
+          ><a class="glow" id="send" target="_blank" rel="noopener noreferrer"
+            >Открыть WhatsApp</a
+          ><button type="button" id="edit">Вернуться к форме</button></dialog
+        ></section
+      ></main
+    ><footer
+      >✧<p>Ваша судьба в надёжных руках</p
+      ><small>Демонстрационный макет</small></footer
+    ></body
+  ></html
+>

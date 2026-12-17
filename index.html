@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1" /><title>Луна</title
+    ><link rel="icon" href="assets/images/moon.svg" /><link
+      rel="stylesheet"
+      href="assets/css/style.css" /><script
+      defer
+      src="assets/js/site.js"
+    ></script><script defer src="config/contacts.js"></script><script defer src="assets/js/booking.js"></script></head
+  ><body class="home"
+    ><header
+      ><a class="brand" href="index.html"
+        ><img src="assets/images/moon.svg" alt="" /><span>Луна</span></a
+      ><button
+        class="menu"
+        aria-expanded="false"
+        aria-controls="navigation"
+        aria-label="Открыть меню"
+        >☰</button
+      ><nav id="navigation" aria-label="Меню" hidden
+        ><a href="index.html#services">Услуги</a
+        ><a href="index.html#about">Обо мне</a
+        ><a href="index.html#faq">Частые вопросы</a
+        ><a href="#consultation-booking">Запись</a></nav
+      ></header
+    ><main
+      ><section class="hero"
+        ><div class="portrait" aria-hidden="true">
+          <div class="portrait-frame">
+            <img class="portrait-image" src="assets/images/portrait.webp" width="360" height="397" alt="" fetchpriority="high" />
+            <svg class="night-air" viewBox="0 0 360 397" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="silk" x1="0" y1="1" x2=".35" y2="0" gradientUnits="objectBoundingBox">
+                  <stop stop-color="#eee0ff" stop-opacity=".15"/>
+                  <stop offset=".28" stop-color="#dcadff" stop-opacity=".78"/>
+                  <stop offset=".68" stop-color="#b983f6" stop-opacity=".54"/>
+                  <stop offset="1" stop-color="#bc90ff" stop-opacity="0"/>
+                </linearGradient>
+                <filter id="soft-mist" x="-30%" y="-25%" width="160%" height="150%">
+                  <feGaussianBlur stdDeviation="3"/>
+                </filter>
+                <clipPath id="behind-cloak">
+                  <path d="M0 0H360V283C293 268 276 221 259 175S226 56 199 29Q159 4 136 32C106 58 93 120 72 155S34 217 0 225Z"/>
+                </clipPath>
+                <path id="rising-vapour" d="M189 252C172 237 134 231 146 214C157 198 195 195 179 178C168 167 137 150 155 130C134 144 144 164 165 179C186 196 146 198 137 213C124 236 167 239 189 252Z"/>
+                <path id="glint" d="M0 -4Q.5 -.5 3 0Q.5 .6 0 4Q-.6 .5 -3 0Q-.6 -.6 0 -4Z"/>
+              </defs>
+              <g clip-path="url(#behind-cloak)">
+                <g class="back-mist" fill="none" stroke="#b781e6" filter="url(#soft-mist)">
+                  <path d="M-40 234C41 221 91 153 37 139S24 92 97 80S133 30 115 12" stroke-width="8" opacity=".48"/>
+                  <path d="M391 215C311 188 281 158 319 132S374 107 310 82S263 58 291 35" stroke-width="10" opacity=".4"/>
+                </g>
+                <g class="sky-stars" fill="#f5dfff">
+                  <g class="star-near"><use href="#glint" x="48" y="57"/><use href="#glint" x="319" y="119"/><circle cx="76" cy="127" r="1"/></g>
+                  <g class="star-far"><use href="#glint" x="281" y="42"/><use href="#glint" x="29" y="164"/><circle cx="95" cy="38" r="1.3"/><circle cx="337" cy="65" r="1"/></g>
+                </g>
+              </g>
+              <g class="orb-vapour" fill="url(#silk)">
+                <use href="#rising-vapour" filter="url(#soft-mist)"/>
+                <use href="#rising-vapour" opacity=".54"/>
+              </g>
+              <g transform="translate(376 12) scale(-.98 .95)">
+                <use class="orb-vapour trailing" href="#rising-vapour" fill="url(#silk)" opacity=".5"/>
+              </g>
+            </svg>
+            <span class="sphere-light"></span>
+          </div>
+        </div><div class="herotext"
+          ><h1>Ваша судьба уже знает ответ</h1
+          ><p
+            >Я помогу вам найти путь, раскрыть тайны и изменить свою жизнь к
+            лучшему.</p
+          ><a class="glow" href="#consultation-booking"
+            >Получить консультацию ✧</a
+          ></div
+        ></section
+      ><section
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h2 id="services">Услуги</h2
+        ><p class="sub">Выберите, что вас интересует</p
+        ><div class="cards"
+          ><a href="#preview-tarot" aria-controls="preview-tarot"
+            ><img src="assets/images/tarot.svg" alt="" /><b
+              >Таро и расклады</b
+            ></a
+          ><a href="#preview-astro" aria-controls="preview-astro"
+            ><img src="assets/images/astrology.svg" alt="" /><b
+              >Астрология</b
+            ></a
+          ><a href="#preview-magic"
+            ><img src="assets/images/magic.svg" alt="" /><b>Магия</b></a
+          ><a href="#preview-ritual"
+            ><img src="assets/images/ritual.svg" alt="" /><b>Обряды</b></a
+          ></div
+        ></section
+      >
+<article class="consultation-block" id="preview-tarot" aria-labelledby="tarot-title">
+<section class="service"
+        ><p class="label">Индивидуальная консультация</p
+        ><div class="orb"><img src="assets/images/tarot.svg" alt="" /></div
+        ><h2 class="consultation-title" id="tarot-title">Таро и расклады</h2><p class="sub">Карты как язык образов</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><p
+          >Выберите вопрос, к которому хочется присмотреться. На консультации
+          обсудим образы карт и ваши ассоциации.</p
+        ><a class="glow" href="#consultation-booking" data-format="tarot"
+          >Записаться на встречу ✧</a
+        ></section
+      ><section class="reading"
+        ><h3>Как сформулировать вопрос?</h3><p
+          >Вместо общего «Что будет дальше?» вспомните конкретный выбор.
+          Например, что вас привлекает в новом деле и что удерживает от первого
+          шага.</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h3>Как проходит встреча</h3><p
+          >В начале вы расскажете о своём вопросе. В конце оставим время, чтобы
+          собрать ваши наблюдения и обсудить, что хочется взять с собой.</p
+        ></section
+      >
+</article>
+<article class="consultation-block" id="preview-astro" aria-labelledby="astro-title">
+<section class="service"
+        ><p class="label">Индивидуальная консультация</p
+        ><div class="orb"
+          ><img src="assets/images/astrology.svg" alt="" /></div
+        ><h2 class="consultation-title" id="astro-title">Астрология</h2><p class="sub">Личная карта</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><p
+          >Встреча для тех, кому близок язык планет и созвездий. Вместе
+          рассмотрим символы карты и темы, которые отзываются вам сейчас.</p
+        ><a class="glow" href="#consultation-booking" data-format="astro"
+          >Записаться на встречу ✧</a
+        ></section
+      ><section class="reading"
+        ><h3>Что подготовить?</h3><p
+          >Если известны дата, город и время рождения, запишите их до встречи.
+          Можно заранее выбрать одну тему для разговора.</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h3>Как проходит встреча</h3><p
+          >В начале вы расскажете о своём вопросе. В конце оставим время, чтобы
+          собрать ваши наблюдения и обсудить, что хочется взять с собой.</p
+        ></section
+      >
+</article>
+<article class="consultation-block" id="preview-magic" aria-labelledby="magic-title">
+<section class="service"
+        ><p class="label">Индивидуальная консультация</p
+        ><div class="orb"><img src="assets/images/magic.svg" alt="" /></div
+        ><h2 class="consultation-title" id="magic-title">Магия</h2><p class="sub">Личные символы</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><p
+          >У знакомой вещи, цвета или жеста может быть особый смысл. Посвятим
+          встречу образу, который вы хотели бы лучше понять.</p
+        ><a class="glow" href="#consultation-booking" data-format="magic"
+          >Записаться на встречу ✧</a
+        ></section
+      ><section class="reading"
+        ><h3>С чего начать?</h3><p
+          >Вспомните символ, к которому вы часто возвращаетесь. Что вы
+          чувствуете, когда замечаете его?</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h3>Как проходит встреча</h3><p
+          >В начале вы расскажете о своём вопросе. В конце оставим время, чтобы
+          собрать ваши наблюдения и обсудить, что хочется взять с собой.</p
+        ></section
+      >
+</article>
+<article class="consultation-block" id="preview-ritual" aria-labelledby="ritual-title">
+<section class="service"
+        ><p class="label">Индивидуальная консультация</p
+        ><div class="orb"><img src="assets/images/ritual.svg" alt="" /></div
+        ><h2 class="consultation-title" id="ritual-title">Обряды</h2><p class="sub">Ритуалы перехода</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><p
+          >Иногда хочется отметить завершение одного этапа и начало другого.
+          Подберём простое символическое действие для этого момента.</p
+        ><a class="glow" href="#consultation-booking" data-format="ritual"
+          >Записаться на встречу ✧</a
+        ></section
+      ><section class="reading"
+        ><h3>Что принести на встречу?</h3><p
+          >Можно выбрать памятный предмет или записать несколько слов о том, с
+          чем вы прощаетесь и что хотите сохранить.</p
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h3>Как проходит встреча</h3><p
+          >В начале вы расскажете о своём вопросе. В конце оставим время, чтобы
+          собрать ваши наблюдения и обсудить, что хочется взять с собой.</p
+        ></section
+      >
+</article>
+<article class="consultation-block" id="consultation-booking" aria-labelledby="booking-title">
+<section class="service"
+        ><p class="label">Личная встреча</p
+        ><div class="orb"><img src="assets/images/moon.svg" alt="" /></div
+        ><h2 class="consultation-title" id="booking-title">Запись<br />на консультацию</h2
+        ><p>Выберите направление и оставьте контакт для ответа.</p></section
+      ><section class="form"
+        ><form id="request"
+          ><label
+            >Как к вам обращаться?<input
+              required
+              name="person"
+              maxlength="80"
+              autocomplete="given-name"
+              placeholder="Ваше имя" /></label
+          ><label
+            >Формат<select name="format"
+              ><option value="tarot">Таро и расклады</option
+              ><option value="astro">Астрология</option
+              ><option value="magic">Магия</option
+              ><option value="ritual">Обряды</option></select
+            ></label
+          ><label
+            >Контакт для ответа<input
+              required
+              name="contact"
+              maxlength="100"
+              placeholder="Телефон или @username" /></label
+          ><label
+            >Ваш вопрос<textarea
+              name="question"
+              maxlength="1200"
+              placeholder="По желанию"
+            ></textarea></label
+          ><button class="glow" type="submit" disabled
+            >Написать в WhatsApp ✧</button
+          ><noscript
+            >Для подготовки сообщения включите JavaScript.</noscript
+          ></form
+        ><dialog id="review" aria-labelledby="review-title"
+          ><h2 id="review-title">Ваше сообщение</h2><p id="draft"></p
+          ><p id="delivery"></p
+          ><a class="glow" id="send" target="_blank" rel="noopener noreferrer"
+            >Открыть WhatsApp</a
+          ><button type="button" id="edit">Вернуться к форме</button></dialog
+        ></section
+      >
+</article>
+<section
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h2 id="about">Обо мне</h2
+        ><div class="about"
+          ><img class="art" src="assets/images/moon-cat.webp" width="310" height="216" alt="" loading="lazy" /><p
+            >Меня зовут Луна. Я таролог и астролог. На встречах мы говорим о
+            том, что тревожит, и ищем образы, которые помогают назвать
+            важное.</p
+          ></div
+        ></section
+      ><section
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h2>Отзывы</h2
+        ><blockquote
+          ><b>Алина</b> <span>★★★★★</span
+          ><p>Спасибо за расклад! Всё очень точно!</p></blockquote
+        ><blockquote
+          ><b>Мария</b> <span>★★★★★</span
+          ><p>Благодарю от всего сердца ♡</p></blockquote
+        ><blockquote
+          ><b>Дарья</b> <span>★★★★★</span
+          ><p>Лучший таролог! Рекомендую ♡</p></blockquote
+        ></section
+      ><section
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h2 id="faq">Частые вопросы</h2
+        ><div class="faq"
+          ><button aria-expanded="false" aria-controls="answer-0"
+            >Как проходит консультация?<b aria-hidden="true">+</b></button
+          ><p id="answer-0" hidden
+            >Сначала согласуем формат и время в переписке. На встрече обсудим
+            ваш вопрос, а в конце оставим время для уточнений.</p
+          ></div
+        ><div class="faq"
+          ><button aria-expanded="false" aria-controls="answer-1"
+            >Можно ли задать несколько вопросов?<b aria-hidden="true"
+              >+</b
+            ></button
+          ><p id="answer-1" hidden
+            >Да. Расскажите, какие темы вас волнуют, и мы вместе выберем, с
+            какой начать.</p
+          ></div
+        ><div class="faq"
+          ><button aria-expanded="false" aria-controls="answer-2"
+            >Как согласовать время встречи?<b aria-hidden="true">+</b></button
+          ><p id="answer-2" hidden
+            >Выберите услугу и заполните форму записи. День, часовой пояс и
+            время встречи уточним в WhatsApp.</p
+          ></div
+        ></section
+      ><section class="cta"
+        ><div class="rule" aria-hidden="true"><i></i>✧<i></i></div
+        ><h2>Готовы узнать ответ?</h2
+        ><p>Напишите мне, чтобы выбрать удобное время.</p
+        ><a class="glow" href="#consultation-booking"
+          >Написать в WhatsApp ✧</a
+        ></section
+      ></main
+    ><footer
+      >✧<p>Ваша судьба в надёжных руках</p
+      ><small>Демонстрационный макет</small></footer
+    ></body
+  ></html
+>
